@@ -3,6 +3,7 @@
   <h1>AI 文档无损导出助手 (AI Doc Exporter v2.1)</h1>
   <p><b>零注册登录 · 100% 纯浏览器本地离线编译 · Word 原生公式 (OMML) · 双击唤起 Microsoft Visio · 标准学术三线表</b></p>
   <p>
+    ⚡ <b>免登录 24h 自动发卡直达通道（微信/支付宝秒发激活码）</b>：<a href="https://www.16688.com.cn/goods/G68427441">https://www.16688.com.cn/goods/G68427441</a><br/>
     🔗 <b>官方爱发电创作者主页（赞助与激活码获取）</b>：<a href="https://ifdian.net/a/AIChatToLocal">https://ifdian.net/a/AIChatToLocal</a><br/>
     🧩 <b>Microsoft Edge 扩展商店</b>：<a href="https://microsoftedge.microsoft.com/addons/detail/aogigfoiaaljempkijlojjligjpnkcod">Edge Add-ons 官方页面</a> ·
     📖 <b>使用说明与隐私政策</b>：<a href="https://docs.qq.com/doc/DS0p5cXJ2V2h1dXNF">官方说明文档</a> ·
@@ -48,4 +49,5 @@
 
 本仓库为《AI 文档无损导出助手》官方发布与文档主页，由本人独立开发并持续跟进 15 大 AI 平台适配维护。
 - **本人唯一官方爱发电创作者主页**：https://ifdian.net/a/AIChatToLocal
+- **⚡ 免注册自动秒发激活码直达购买页**：https://www.16688.com.cn/goods/G68427441
 - 插件全功能零阉割开放（MD / ipynb 永久免计次，新装前 7 天无限畅享，之后每日自动免费恢复 8 次全功能导出），高频重度需求欢迎前往爱发电支持并点亮「🏅 早期赞助者 · 终身无限」徽章！
