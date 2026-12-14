@@ -4,7 +4,6 @@
   <p><b>零注册登录 · 100% 纯浏览器本地离线编译 · Word 原生公式 (OMML) · 双击唤起 Microsoft Visio · 标准学术三线表</b></p>
   <p>
     ⚡ <b>免登录 24h 自动发卡直达通道（微信/支付宝秒发激活码）</b>：<a href="https://www.16688.com.cn/goods/G68427441">https://www.16688.com.cn/goods/G68427441</a><br/>
-    🔗 <b>官方爱发电创作者主页（赞助与激活码获取）</b>：<a href="https://ifdian.net/a/AIChatToLocal">https://ifdian.net/a/AIChatToLocal</a><br/>
     🧩 <b>Microsoft Edge 扩展商店</b>：<a href="https://microsoftedge.microsoft.com/addons/detail/aogigfoiaaljempkijlojjligjpnkcod">Edge Add-ons 官方页面</a> ·
     📖 <b>使用说明与隐私政策</b>：<a href="https://docs.qq.com/doc/DS0p5cXJ2V2h1dXNF">官方说明文档</a> ·
     💬 <b>问题反馈与定制</b>：<a href="https://wj.qq.com/s2/29047119/5qj1/">在线反馈问卷</a>
